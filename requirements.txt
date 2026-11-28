@@ -1,0 +1,16 @@
+certifi>=2024.2.2
+langchain==0.3.27
+langchain-core>=0.3.72,<0.4.0
+langchain-openai==0.3.35
+langchain-community==0.3.31
+langchain-chroma==0.2.6
+langchain-text-splitters==0.3.11
+redis==5.2.0
+unstructured[pdf]==0.18.32
+htmltabletomd==1.0.0
+pillow>=10.0,<12.0
+ipython>=8.0,<10.0
+jq>=1.6,<2.0
+tqdm>=4.66,<5.0
+pymupdf>=1.24,<2.0
+tiktoken>=0.7,<1.0

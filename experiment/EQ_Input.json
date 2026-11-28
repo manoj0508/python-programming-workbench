@@ -1,0 +1,20 @@
+{
+  "EQs": [
+    "NETWEB",
+    "RATNAVEER",
+    "STLTECH",
+    "CUPID"
+  ],
+  "date_from": "2026-01-01",
+  "date_to": "2026-11-10",
+  "fields": [
+    "symbol",
+    "date",
+    "open",
+    "close",
+    "profit_loss_percent"
+  ],
+  "price_basis": "adjusted",
+  "output_file": "experiment/EQ_Analysis_Output.csv",
+  "output_format": "csv"
+}
