@@ -9,6 +9,10 @@ langchain-text-splitters==0.3.8
 redis==5.2.0
 sentry-sdk>=2.0,<3.0
 unstructured[pdf]==0.18.32
+diffusers==0.35.2
+transformers==4.46.3
+accelerate>=0.31.0,<2.0
+hf_transfer==0.1.9
 htmltabletomd==1.0.0
 ipykernel>=6.29,<8.0
 pillow>=10.0,<12.0
